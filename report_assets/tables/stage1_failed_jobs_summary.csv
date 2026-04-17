@@ -1,0 +1,8 @@
+category,count,note
+failed_jobs_total,11,all failed jobs ended with SCF non-convergence in LEANSCF
+failed_triplets,5,triplet states among failed jobs
+failed_quintets,6,quintet states among failed jobs
+failed_distance_ge_2_1A,8,stretched initial distances
+failed_zigzag_chain,7,zigzag-chain family
+failed_linear_chain,3,linear-chain family
+failed_ring12,1,ring12 family

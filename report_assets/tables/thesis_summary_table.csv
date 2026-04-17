@@ -1,0 +1,5 @@
+rank,family,multiplicity,energy_hartree,delta_e_kcal_mol,imaginary_modes_below_threshold,conclusion
+1,double_ring_6_6,1,-297.805239,0.000000,0,global candidate
+2,hexagonal_prism,3,-297.798428,4.273928,0,metastable isomer
+3,bowl_grid_3x4,1,-297.796606,5.417355,0,metastable isomer
+-,planar_grid_3x4,1,-297.803045,1.376579,1,rejected after NumFreq

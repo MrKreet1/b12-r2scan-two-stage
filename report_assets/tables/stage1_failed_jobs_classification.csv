@@ -1,0 +1,12 @@
+job_id,template,distance_angstrom,multiplicity,terminal_cause,category,supporting_diagnostics
+job-0012,linear_chain,2.1,5,SCF not converged in LEANSCF,stretched linear-chain open-shell instability,open-shell state; internal-coordinate rebuilds; stretched geometry
+job-0014,linear_chain,2.3,3,SCF not converged in LEANSCF,stretched linear-chain open-shell instability,open-shell state; internal-coordinate rebuilds; stretched geometry
+job-0015,linear_chain,2.3,5,SCF not converged in LEANSCF,stretched linear-chain open-shell instability,open-shell state; internal-coordinate rebuilds; stretched geometry
+job-0017,zigzag_chain,1.5,3,SCF not converged in LEANSCF,zigzag-chain open-shell instability,open-shell zigzag chain; internal-coordinate rebuilds
+job-0021,zigzag_chain,1.7,5,SCF not converged in LEANSCF,zigzag-chain open-shell instability,open-shell zigzag chain; Cartesian fallback during optimization
+job-0024,zigzag_chain,1.9,5,SCF not converged in LEANSCF,zigzag-chain open-shell instability,open-shell zigzag chain; prolonged TRAH-SCF cycles
+job-0026,zigzag_chain,2.1,3,SCF not converged in LEANSCF,zigzag-chain open-shell instability,small HOMO-LUMO gap warnings; stretched geometry
+job-0027,zigzag_chain,2.1,5,SCF not converged in LEANSCF,zigzag-chain open-shell instability,small HOMO-LUMO gap warnings; stretched geometry
+job-0029,zigzag_chain,2.3,3,SCF not converged in LEANSCF,zigzag-chain open-shell instability,negative HOMO-LUMO gap warnings; many negative Hessian diagonals
+job-0030,zigzag_chain,2.3,5,SCF not converged in LEANSCF,zigzag-chain open-shell instability,open-shell zigzag chain; internal-coordinate rebuilds
+job-0044,ring12,2.3,3,SCF not converged in LEANSCF,ring open-shell instability at largest start distance,open-shell ring; large start distance
