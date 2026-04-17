@@ -1,0 +1,7 @@
+! r2SCAN-3c TightSCF Opt
+%maxcore 2000
+%pal
+  nprocs 1
+end
+
+* xyzfile 0 3 input.xyz

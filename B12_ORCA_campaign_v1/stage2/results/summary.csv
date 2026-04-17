@@ -1,0 +1,13 @@
+job_id,source_stage1_job_id,template,distance_angstrom,multiplicity,status,energy_hartree,lowest_frequency_cm1,imaginary_count_below_threshold,accepted_minimum,output_path
+validate-001-job-0049,job-0049,double_ring_6_6,1.7,1,finished,-297.805238844346,0.000000,0,yes,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-001-job-0049/output.out
+validate-002-job-0046,job-0046,double_ring_6_6,1.5,1,finished,-297.805238784993,0.000000,0,yes,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-002-job-0046/output.out
+validate-003-job-0052,job-0052,double_ring_6_6,1.9,1,finished,-297.805238807772,0.000000,0,yes,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-003-job-0052/output.out
+validate-004-job-0088,job-0088,planar_grid_3x4,2.3,1,finished,-297.803045126785,-100.120000,1,no,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-004-job-0088/output.out
+validate-005-job-0085,job-0085,planar_grid_3x4,2.1,1,finished,-297.803045061835,-87.820000,1,no,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-005-job-0085/output.out
+validate-006-job-0076,job-0076,planar_grid_3x4,1.5,1,finished,-297.798322225485,-124.410000,2,no,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-006-job-0076/output.out
+validate-007-job-0071,job-0071,hexagonal_prism,2.1,3,finished,-297.798427906135,0.000000,0,yes,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-007-job-0071/output.out
+validate-008-job-0100,job-0100,bowl_grid_3x4,2.1,1,finished,-297.796604758452,0.000000,0,yes,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-008-job-0100/output.out
+validate-009-job-0091,job-0091,bowl_grid_3x4,1.5,1,finished,-297.796605739828,0.000000,0,yes,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-009-job-0091/output.out
+validate-010-job-0094,job-0094,bowl_grid_3x4,1.7,1,finished,-297.796605091518,0.000000,0,yes,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-010-job-0094/output.out
+validate-011-job-0103,job-0103,bowl_grid_3x4,2.3,1,finished,-297.796605138286,0.000000,0,yes,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-011-job-0103/output.out
+validate-012-job-0097,job-0097,bowl_grid_3x4,1.9,1,finished,-297.796605237781,0.000000,0,yes,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-012-job-0097/output.out

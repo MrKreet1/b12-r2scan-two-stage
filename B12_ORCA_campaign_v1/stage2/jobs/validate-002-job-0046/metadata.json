@@ -1,0 +1,7 @@
+{
+  "job_id": "validate-002-job-0046",
+  "source_stage1_job_id": "job-0046",
+  "template": "double_ring_6_6",
+  "distance_angstrom": 1.5,
+  "multiplicity": 1
+}

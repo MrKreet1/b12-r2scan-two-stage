@@ -1,0 +1,18 @@
+Using ORCA_BIN=/opt/orca/orca
+Using WORKERS=4
+Stable mode stage2: nprocs=1 per job
+=== Running validate-002-job-0046 ===
+=== Running validate-001-job-0049 ===
+=== Running validate-003-job-0052 ===
+=== Running validate-004-job-0088 ===
+=== Running validate-005-job-0085 ===
+=== Running validate-006-job-0076 ===
+=== Running validate-007-job-0071 ===
+=== Running validate-008-job-0100 ===
+=== Running validate-009-job-0091 ===
+=== Running validate-010-job-0094 ===
+=== Running validate-011-job-0103 ===
+=== Running validate-012-job-0097 ===
+Wrote /root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/results/summary.csv
+Wrote /root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/results/validated_minima.csv
+Wrote /root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/results/best_verified_minimum.json

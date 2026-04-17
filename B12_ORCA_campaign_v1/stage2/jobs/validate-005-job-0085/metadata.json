@@ -1,0 +1,7 @@
+{
+  "job_id": "validate-005-job-0085",
+  "source_stage1_job_id": "job-0085",
+  "template": "planar_grid_3x4",
+  "distance_angstrom": 2.1,
+  "multiplicity": 1
+}

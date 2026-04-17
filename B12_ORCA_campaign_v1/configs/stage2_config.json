@@ -1,0 +1,6 @@
+{
+  "top_n_from_stage1": 12,
+  "maxcore_mb": 2500,
+  "method_line": "! r2SCAN-3c TightSCF TightOpt NumFreq",
+  "imaginary_threshold_cm1": -20.0
+}

@@ -1,0 +1,13 @@
+{
+  "job_id": "validate-001-job-0049",
+  "source_stage1_job_id": "job-0049",
+  "template": "double_ring_6_6",
+  "distance_angstrom": 1.7,
+  "multiplicity": 1,
+  "status": "finished",
+  "energy_hartree": "-297.805238844346",
+  "lowest_frequency_cm1": "0.000000",
+  "imaginary_count_below_threshold": "0",
+  "accepted_minimum": "yes",
+  "output_path": "/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-001-job-0049/output.out"
+}

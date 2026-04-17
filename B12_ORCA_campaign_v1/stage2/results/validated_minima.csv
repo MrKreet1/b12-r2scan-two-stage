@@ -1,0 +1,10 @@
+rank,job_id,source_stage1_job_id,template,distance_angstrom,multiplicity,energy_hartree,rel_kcal_mol,lowest_frequency_cm1,output_path
+1,validate-001-job-0049,job-0049,double_ring_6_6,1.7,1,-297.805238844346,0.000000,0.000000,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-001-job-0049/output.out
+2,validate-003-job-0052,job-0052,double_ring_6_6,1.9,1,-297.805238807772,0.000023,0.000000,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-003-job-0052/output.out
+3,validate-002-job-0046,job-0046,double_ring_6_6,1.5,1,-297.805238784993,0.000037,0.000000,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-002-job-0046/output.out
+4,validate-007-job-0071,job-0071,hexagonal_prism,2.1,3,-297.798427906135,4.273928,0.000000,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-007-job-0071/output.out
+5,validate-009-job-0091,job-0091,bowl_grid_3x4,1.5,1,-297.796605739828,5.417355,0.000000,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-009-job-0091/output.out
+6,validate-012-job-0097,job-0097,bowl_grid_3x4,1.9,1,-297.796605237781,5.417670,0.000000,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-012-job-0097/output.out
+7,validate-011-job-0103,job-0103,bowl_grid_3x4,2.3,1,-297.796605138286,5.417732,0.000000,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-011-job-0103/output.out
+8,validate-010-job-0094,job-0094,bowl_grid_3x4,1.7,1,-297.796605091518,5.417762,0.000000,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-010-job-0094/output.out
+9,validate-008-job-0100,job-0100,bowl_grid_3x4,2.1,1,-297.796604758452,5.417971,0.000000,/root/B12_campaign_generator/B12_ORCA_campaign_v1/stage2/jobs/validate-008-job-0100/output.out
