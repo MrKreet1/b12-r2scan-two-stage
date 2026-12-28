@@ -1,4 +1,12 @@
+<div align="center">
+
 # Кластер B12 в ORCA: двухэтапный поиск структур на r2SCAN-3c
+
+![ORCA 6.1.1](https://img.shields.io/badge/ORCA-6.1.1-1f6feb?style=flat-square) ![r2SCAN-3c](https://img.shields.io/badge/r2SCAN--3c-8250df?style=flat-square) ![NumFreq](https://img.shields.io/badge/NumFreq-8250df?style=flat-square) ![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+[Результаты](#результаты) · [Что в репозитории](#что-в-репозитории) · [Как повторить](#как-повторить) · [Ограничения](#ограничения)
+
+</div>
 
 Генератор расчётов и результаты двухэтапного поиска низкоэнергетических структур нейтрального кластера `B12` в ORCA 6.1.1. На первом этапе оптимизируются 135 стартовых структур (`r2SCAN-3c TightSCF Opt`). На втором 12 лучших оптимизируются повторно с расчётом частот (`r2SCAN-3c TightSCF TightOpt NumFreq`).
 
