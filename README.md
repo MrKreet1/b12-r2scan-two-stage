@@ -1,88 +1,84 @@
-# B12 ORCA Campaign
+# Кластер B12 в ORCA: двухэтапный поиск структур на r2SCAN-3c
 
-Репозиторий содержит генератор и результаты двухэтапной кампании ORCA для нейтрального кластера `B12`.
+Генератор расчётов и результаты двухэтапного поиска низкоэнергетических структур нейтрального кластера `B12` в ORCA 6.1.1. На первом этапе оптимизируются 135 стартовых структур (`r2SCAN-3c TightSCF Opt`). На втором 12 лучших оптимизируются повторно с расчётом частот (`r2SCAN-3c TightSCF TightOpt NumFreq`).
 
-Основные документы:
+Лучший подтверждённый минимум: синглет семейства `double_ring_6_6` с энергией `-297.805238844346 Eh`.
 
-- [METHODS.md](METHODS.md) — методика, вычислительные условия и воспроизводимость
-- [REPORT.md](REPORT.md) — научный отчет по результатам и итоговые выводы
+![Лучший подтверждённый минимум](report_assets/figures/best_minimum.png)
 
-## Структура проекта
+## Результаты
 
-- `make_b12_campaign.py` — генерация рабочей кампании расчетов
-- `B12_ORCA_campaign_v1/` — рабочая папка кампании
-- `report_generation.py` — генерация графиков, итоговых таблиц и изображений структур
-- `report_assets/` — уже сгенерированные графики, `.xyz` и таблицы для отчета
-- `run_all.sh` — полный сценарий `stage1 -> stage2 -> report assets`
+| Ранг | Семейство | Мультиплетность | Энергия (Eh) | ΔE (kcal/mol) | Мнимые частоты | Вывод |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 1 | `double_ring_6_6` | 1 | -297.805238844346 | 0.000 | 0 | наиболее вероятный глобальный кандидат |
+| 2 | `hexagonal_prism` | 3 | -297.798427906135 | 4.274 | 0 | метастабильный изомер |
+| 3 | `bowl_grid_3x4` | 1 | -297.796605739828 | 5.417 | 0 | метастабильный изомер |
+| - | `planar_grid_3x4` | 1 | -297.803045126785 | 1.377 | 1 | отклонён после `NumFreq` |
 
-Ключевые подкаталоги рабочей кампании:
+Первый этап: 9 стартовых мотивов, 5 расстояний и 3 мультиплетности, всего 135 задач. Успешно завершились 124, в 11 не сошёлся SCF. На второй этап прошли 12 кандидатов: 9 подтверждены как минимумы, 3 отклонены. Минимумом считается структура, у которой нет частот ниже `-20 cm^-1`.
 
-```text
-B12_ORCA_campaign_v1/
-  configs/
-  stage1/
-    jobs/
-    results/
-    scripts/
-  stage2/
-    jobs/
-    results/
-    scripts/
-```
+Все три отклонённые структуры относятся к `planar_grid_3x4`. После первого этапа они шли сразу за `double_ring_6_6`, на `2.63-4.35 kcal/mol` выше, но расчёт частот показал, что это седловые точки. У лучшей из них минимальная частота равна `-100.12 cm^-1`.
 
-## Быстрый запуск
+Три лучшие структуры `double_ring_6_6` получены из стартовых расстояний 1.5, 1.7 и 1.9 A и различаются не более чем на `0.000037 kcal/mol`.
 
-### 1. Сгенерировать кампанию
+Подробности:
+
+- [REPORT.md](REPORT.md): отчёт с графиками, таблицами обоих этапов и разбором несошедшихся задач.
+- [METHODS.md](METHODS.md): методика и условия расчёта.
+- [validated_minima.csv](B12_ORCA_campaign_v1/stage2/results/validated_minima.csv): все девять подтверждённых минимумов.
+- [report_assets/figures](report_assets/figures), [report_assets/structures](report_assets/structures), [report_assets/tables](report_assets/tables): графики, структуры `.xyz` и таблицы для отчёта.
+
+## Что в репозитории
+
+| Путь | Что внутри |
+| --- | --- |
+| `make_b12_campaign.py` | Создаёт папку `B12_ORCA_campaign_v1/` с входными файлами и скриптами обоих этапов |
+| `B12_ORCA_campaign_v1/configs/` | Настройки этапов: `stage1_config.json` и `stage2_config.json` |
+| `B12_ORCA_campaign_v1/stage1/` | Первый этап: расчёты в `jobs/`, сводные таблицы в `results/`, скрипты в `scripts/` |
+| `B12_ORCA_campaign_v1/stage2/` | Второй этап, устроен так же |
+| `report_generation.py` | Строит графики, таблицы и изображения структур |
+| `report_assets/` | Результат работы `report_generation.py` |
+| `run_all.sh` | Запускает оба этапа и сборку материалов отчёта |
+| `requirements.txt` | Зависимости Python для графиков |
+
+Стартовые мотивы: `linear_chain`, `zigzag_chain`, `ring12`, `double_ring_6_6`, `hexagonal_prism`, `planar_grid_3x4`, `bowl_grid_3x4`, `icosahedron`, `cuboctahedron`. Стартовые расстояния: `1.5`, `1.7`, `1.9`, `2.1`, `2.3 A`. Мультиплетности: `1`, `3`, `5`.
+
+Сводные таблицы этапов:
+
+- `B12_ORCA_campaign_v1/stage1/results/`: `summary.csv`, `top_finished.csv`, `best_stage1.json`;
+- `B12_ORCA_campaign_v1/stage2/results/`: `summary.csv`, `validated_minima.csv`, `best_verified_minimum.json`.
+
+## Как повторить
+
+Нужны Linux, ORCA 6.1.1 и Python 3. Рекомендуемый сервер: 8 vCPU и 24 GB RAM. Каждая задача ORCA идёт на одном ядре, переменная `WORKERS` задаёт число одновременных задач.
 
 ```bash
+pip install -r requirements.txt
 python3 make_b12_campaign.py
-```
 
-### 2. Запустить Stage 1
-
-```bash
 cd B12_ORCA_campaign_v1/stage1
 ORCA_BIN=/opt/orca/orca WORKERS=2 bash scripts/run_stage1_parallel_safe.sh | tee stage1_run.log
-```
 
-### 3. Подготовить и запустить Stage 2
-
-```bash
 cd ../..
 python3 B12_ORCA_campaign_v1/stage2/scripts/generate_stage2_from_stage1.py
 
 cd B12_ORCA_campaign_v1/stage2
 ORCA_BIN=/opt/orca/orca WORKERS=2 bash scripts/run_stage2_parallel_safe.sh | tee stage2_run.log
-```
 
-### 4. Перегенерировать графики и отчетные артефакты
-
-```bash
+cd ../..
 python3 report_generation.py
 ```
 
-## Полный прогон
-
-Если кампания запускается с нуля на Linux-сервере, можно использовать:
+То же одной командой:
 
 ```bash
 ORCA_BIN=/opt/orca/orca WORKERS=2 bash run_all.sh
 ```
 
-## Зависимости
+`run_all.sh` вызывает `make_b12_campaign.py` только если папки `B12_ORCA_campaign_v1/` ещё нет. Скрипты этапов пропускают задачи, которые уже завершились нормально, поэтому прерванный запуск можно продолжить.
 
-Python-зависимости для генерации графиков перечислены в [requirements.txt](requirements.txt).
+Число кандидатов для второго этапа (`top_n_from_stage1`) и порог мнимых частот (`imaginary_threshold_cm1`) задаются в `B12_ORCA_campaign_v1/configs/stage2_config.json`.
 
-```bash
-pip install -r requirements.txt
-```
+## Ограничения
 
-## Уже подготовленные артефакты
-
-- [Графики](report_assets/figures)
-- [Структуры `.xyz`](report_assets/structures)
-- [Таблицы для отчета и диплома](report_assets/tables)
-
-## Коротко о результате
-
-В рамках текущего пространства поиска и используемого уровня теории лучшим подтвержденным минимумом оказался синглетный изомер семейства `double_ring_6_6` с энергией `-297.805238844346 Eh`. Подробный разбор, графики и таблицы приведены в [REPORT.md](REPORT.md).
+Результат относится к этому набору стартовых мотивов, расстояний и к уровню теории `r2SCAN-3c`. Глобальный минимум `B12` этим не доказан: `double_ring_6_6` остаётся наиболее вероятным кандидатом среди проверенных структур. При другой версии ORCA, другом наборе стартов или другом пороге мнимых частот список минимумов может измениться.
